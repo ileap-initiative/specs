@@ -3,7 +3,7 @@ Title: iLEAP Technical Specifications (Version 1.1.0-draft.3)
 Shortname: ileap-extension
 Status: LD
 Status Text: Technical Specification Pre-Release
-ED: https://specs.ileap.global/
+ED: https://specs.ileap.global/TR/2026/ileap-extension-20261221/
 TR: https://specs.ileap.global/TR/2025/ileap-extension-20250527/
 Canonical URL: ED
 Editor: Martin Pompéry, https://sine.foundation, martin@sine.foundation
